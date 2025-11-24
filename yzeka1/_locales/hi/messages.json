@@ -1,0 +1,818 @@
+{
+   "affiliates_availablePoints": {
+      "message": "उपलब्ध प्वाइंट"
+   },
+   "affiliates_firstSale": {
+      "message": "पहली बिक्री"
+   },
+   "affiliates_firstSaleCommission": {
+      "message": "पहली बिक्री कमीशन"
+   },
+   "affiliates_noPoints": {
+      "message": "आपके पास अभी तक प्वाइंट नहीं हैं"
+   },
+   "affiliates_points": {
+      "message": "प्वाइंट"
+   },
+   "affiliates_pointsCalculation": {
+      "message": "प्वाइंट गणना"
+   },
+   "affiliates_pointsHistory": {
+      "message": "प्वाइंट इतिहास"
+   },
+   "affiliates_pointsThisMonth": {
+      "message": "इस महीने के प्वाइंट"
+   },
+   "affiliates_pointsWillAppear": {
+      "message": "जब आपके रेफरल खरीदारी करेंगे तो प्वाइंट यहाँ दिखाई देंगे"
+   },
+   "affiliates_pointsWithdrawal": {
+      "message": "प्वाइंट निकासी"
+   },
+   "affiliates_recurring": {
+      "message": "नवीनीकरण"
+   },
+   "affiliates_recurringCommission": {
+      "message": "आवर्ती कमीशन"
+   },
+   "affiliates_term1": {
+      "message": "जब कोई रेफर किया गया उपयोगकर्ता पहली खरीदारी करता है तो आपको कमीशन प्रतिशत प्राप्त होगा। प्रतिशत आपके एफिलिएट स्तर के अनुसार भिन्न हो सकता है।"
+   },
+   "affiliates_term2": {
+      "message": "पहली खरीदारी के बाद, आपके रेफरल द्वारा किए गए प्रत्येक नवीनीकरण या अतिरिक्त खरीदारी पर आप कमीशन प्रतिशत कमाएंगे। यह प्रतिशत स्थायी रूप से लागू होता है जब तक उपयोगकर्ता सक्रिय रहता है।"
+   },
+   "affiliates_term3": {
+      "message": "प्वाइंट स्वचालित रूप से प्रत्येक लेनदेन की राशि और आपके आवंटित कमीशन प्रतिशत के आधार पर गणना किए जाते हैं। भुगतान पुष्टि के तुरंत बाद प्वाइंट क्रेडिट किए जाते हैं।"
+   },
+   "affiliates_term4": {
+      "message": "संचित प्वाइंट तब निकाले जा सकते हैं जब आप निर्धारित न्यूनतम तक पहुँच जाते हैं। निकासी 3-5 कार्य दिवसों में संसाधित की जाती है।"
+   },
+   "affiliates_term5": {
+      "message": "कमीशन प्रतिशत व्यक्तिगत हैं और भिन्न हो सकते हैं। अपनी विशिष्ट दरें जानने के लिए व्यवस्थापक से परामर्श करें।"
+   },
+   "affiliates_term6": {
+      "message": "🔒 केवल VIP उपयोगकर्ता ही प्वाइंट निकासी का अनुरोध कर सकते हैं। आप एप्लिकेशन में 10 प्वाइंट को एक VIP महीने के लिए एक्सचेंज कर सकते हैं। एक्सचेंज प्रोसेस करने के लिए समर्थन से संपर्क करें।"
+   },
+   "affiliates_termsTitle": {
+      "message": "प्रोग्राम के नियम और शर्तें"
+   },
+   "affiliates_yourRates": {
+      "message": "आपकी कमीशन दरें"
+   },
+   "alert_accept": {
+      "message": "स्वीकार करें"
+   },
+   "alert_cancel": {
+      "message": "रद्द करें"
+   },
+   "alert_inputPlaceholder": {
+      "message": "पाठ दर्ज करें..."
+   },
+   "app_name": {
+      "message": "Wasubo"
+   },
+   "app_version": {
+      "message": "2.0.5"
+   },
+   "calendar_alertError": {
+      "message": "त्रुटि"
+   },
+   "calendar_alertInfo": {
+      "message": "जानकारी"
+   },
+   "calendar_alertSuccess": {
+      "message": "सफलता"
+   },
+   "calendar_alertWarning": {
+      "message": "चेतावनी"
+   },
+   "calendar_confirmAccept": {
+      "message": "स्वीकार करें"
+   },
+   "calendar_confirmCancel": {
+      "message": "रद्द करें"
+   },
+   "calendar_confirmDelete": {
+      "message": "हटाएं"
+   },
+   "calendar_createFirstEvent": {
+      "message": "पहला इवेंट बनाएं"
+   },
+   "calendar_dayFriday": {
+      "message": "शुक्र"
+   },
+   "calendar_dayMonday": {
+      "message": "सोम"
+   },
+   "calendar_daySaturday": {
+      "message": "शनि"
+   },
+   "calendar_daySunday": {
+      "message": "रवि"
+   },
+   "calendar_dayThursday": {
+      "message": "गुरु"
+   },
+   "calendar_dayTuesday": {
+      "message": "मंगल"
+   },
+   "calendar_dayWednesday": {
+      "message": "बुध"
+   },
+   "calendar_deleteConfirm": {
+      "message": "क्या आप वाकई हटाना चाहते हैं"
+   },
+   "calendar_deleteError": {
+      "message": "इवेंट हटाने में त्रुटि"
+   },
+   "calendar_deleteEvent": {
+      "message": "इवेंट हटाएं"
+   },
+   "calendar_deleteGoogleError": {
+      "message": "इवेंट स्थानीय रूप से हटा दिया गया लेकिन Google Calendar से हटाने में त्रुटि हुई"
+   },
+   "calendar_deleteGoogleWarning": {
+      "message": "यह इवेंट Google Calendar से भी हटा दिया जाएगा"
+   },
+   "calendar_eventDeleted": {
+      "message": "इवेंट सफलतापूर्वक हटा दिया गया"
+   },
+   "calendar_eventMoved": {
+      "message": "इवेंट को स्थानांतरित किया गया"
+   },
+   "calendar_eventNotFound": {
+      "message": "हटाने के लिए इवेंट नहीं मिला"
+   },
+   "calendar_eventTypeMessage": {
+      "message": "संदेश"
+   },
+   "calendar_eventTypeReminder": {
+      "message": "रिमाइंडर"
+   },
+   "calendar_eventTypeTask": {
+      "message": "कार्य"
+   },
+   "calendar_eventsOf": {
+      "message": "इवेंट्स"
+   },
+   "calendar_monthApril": {
+      "message": "अप्रैल"
+   },
+   "calendar_monthAugust": {
+      "message": "अगस्त"
+   },
+   "calendar_monthDecember": {
+      "message": "दिसंबर"
+   },
+   "calendar_monthFebruary": {
+      "message": "फरवरी"
+   },
+   "calendar_monthJanuary": {
+      "message": "जनवरी"
+   },
+   "calendar_monthJuly": {
+      "message": "जुलाई"
+   },
+   "calendar_monthJune": {
+      "message": "जून"
+   },
+   "calendar_monthMarch": {
+      "message": "मार्च"
+   },
+   "calendar_monthMay": {
+      "message": "मई"
+   },
+   "calendar_monthNovember": {
+      "message": "नवंबर"
+   },
+   "calendar_monthOctober": {
+      "message": "अक्टूबर"
+   },
+   "calendar_monthSeptember": {
+      "message": "सितंबर"
+   },
+   "calendar_newEvent": {
+      "message": "नया इवेंट"
+   },
+   "calendar_noEvents": {
+      "message": "कोई इवेंट शेड्यूल नहीं है"
+   },
+   "calendar_noTitle": {
+      "message": "कोई शीर्षक नहीं"
+   },
+   "calendar_subtitle": {
+      "message": "केवल आपके रिमाइंडर और कार्य Google Calendar के साथ सिंक होंगे"
+   },
+   "calendar_syncButton": {
+      "message": "Google Calendar के साथ सिंक करें"
+   },
+   "calendar_syncError": {
+      "message": "सिंक त्रुटि"
+   },
+   "calendar_syncEvery15min": {
+      "message": "हर 15 मिनट"
+   },
+   "calendar_syncEvery1hour": {
+      "message": "हर 1 घंटे"
+   },
+   "calendar_syncEvery2hours": {
+      "message": "हर 2 घंटे"
+   },
+   "calendar_syncEvery30min": {
+      "message": "हर 30 मिनट"
+   },
+   "calendar_syncEvery5min": {
+      "message": "हर 5 मिनट"
+   },
+   "calendar_syncManually": {
+      "message": "मैन्युअल रूप से सिंक करें"
+   },
+   "calendar_syncSuccess": {
+      "message": "इवेंट Google Calendar के साथ सिंक हो गए"
+   },
+   "calendar_syncWarning": {
+      "message": "संपर्कों के साथ इवेंट सिंक नहीं हुए"
+   },
+   "calendar_syncWarningDetail": {
+      "message": "संपर्कों के लिए संदेश Google Calendar के साथ सिंक नहीं होते"
+   },
+   "calendar_title": {
+      "message": "कैलेंडर"
+   },
+   "calendar_today": {
+      "message": "आज"
+   },
+   "calendar_viewList": {
+      "message": "सूची"
+   },
+   "calendar_viewMonth": {
+      "message": "महीना"
+   },
+   "calendar_viewWeek": {
+      "message": "सप्ताह"
+   },
+   "chatbot_actionAudioDescription": {
+      "message": "भेजे जाने वाले ऑडियो का URL दर्ज करें"
+   },
+   "chatbot_actionAudioLabel": {
+      "message": "ऑडियो URL"
+   },
+   "chatbot_actionAudioPlaceholder": {
+      "message": "https://example.com/audio.mp3"
+   },
+   "chatbot_actionDescription": {
+      "message": "अब कुछ करें जब उपरोक्त शर्तों में से एक पूरी हो जाए"
+   },
+   "chatbot_actionFlowDescription": {
+      "message": "जब शर्तें पूरी होंगी तो फ्लो निष्पादित होगा"
+   },
+   "chatbot_actionFlowEmpty": {
+      "message": "कोई फ्लो उपलब्ध नहीं है। पहले फ्लो सेक्शन में एक फ्लो बनाएं।"
+   },
+   "chatbot_actionFlowLabel": {
+      "message": "फ्लो चुनें"
+   },
+   "chatbot_actionFlowPlaceholder": {
+      "message": "एक फ्लो चुनें"
+   },
+   "chatbot_actionImageDescription": {
+      "message": "भेजी जाने वाली छवि का URL दर्ज करें"
+   },
+   "chatbot_actionImageLabel": {
+      "message": "छवि URL"
+   },
+   "chatbot_actionImagePlaceholder": {
+      "message": "https://example.com/image.jpg"
+   },
+   "chatbot_actionLabel": {
+      "message": "क्रिया"
+   },
+   "chatbot_actionLabelAddToList": {
+      "message": "सूची में जोड़ें"
+   },
+   "chatbot_actionLabelExecuteFlow": {
+      "message": "फ्लो निष्पादित करें"
+   },
+   "chatbot_actionLabelSend": {
+      "message": "भेजें"
+   },
+   "chatbot_actionLabelSendAudio": {
+      "message": "ऑडियो भेजें"
+   },
+   "chatbot_actionLabelSendImage": {
+      "message": "छवि भेजें"
+   },
+   "chatbot_actionListContacts": {
+      "message": "संपर्क"
+   },
+   "chatbot_actionListEmpty": {
+      "message": "कोई सूची उपलब्ध नहीं है। पहले एक सूची बनाएं।"
+   },
+   "chatbot_actionListLabel": {
+      "message": "सूची चुनें"
+   },
+   "chatbot_actionListPlaceholder": {
+      "message": "एक सूची चुनें"
+   },
+   "chatbot_actionMessageDescription": {
+      "message": "आप वैयक्तिकृत करने के लिए {{नाम}} जैसे चर का उपयोग कर सकते हैं"
+   },
+   "chatbot_actionMessageLabel": {
+      "message": "संदेश"
+   },
+   "chatbot_actionMessagePlaceholder": {
+      "message": "स्वचालित उत्तर संदेश लिखें"
+   },
+   "chatbot_actionModalTitle": {
+      "message": "क्रिया जोड़ें"
+   },
+   "chatbot_actionTypeAddToList": {
+      "message": "सूची में जोड़ें"
+   },
+   "chatbot_actionTypeExecuteFlow": {
+      "message": "फ्लो"
+   },
+   "chatbot_actionTypeLabel": {
+      "message": "क्रिया का प्रकार"
+   },
+   "chatbot_actionTypeSendAudio": {
+      "message": "उत्तर ऑडियो"
+   },
+   "chatbot_actionTypeSendImage": {
+      "message": "उत्तर छवि"
+   },
+   "chatbot_actionTypeSendMessage": {
+      "message": "उत्तर संदेश"
+   },
+   "chatbot_actions": {
+      "message": "क्रियाएं"
+   },
+   "chatbot_active": {
+      "message": "सक्रिय"
+   },
+   "chatbot_addAction": {
+      "message": "क्रिया जोड़ें"
+   },
+   "chatbot_addCondition": {
+      "message": "शर्त जोड़ें"
+   },
+   "chatbot_chatTypeAll": {
+      "message": "सभी"
+   },
+   "chatbot_chatTypeGroup": {
+      "message": "समूह"
+   },
+   "chatbot_chatTypeIndividual": {
+      "message": "व्यक्तिगत"
+   },
+   "chatbot_chatTypeLabel": {
+      "message": "चैट प्रकार"
+   },
+   "chatbot_chatTypePersonal": {
+      "message": "व्यक्तिगत"
+   },
+   "chatbot_conditionLabelContains": {
+      "message": "शामिल है"
+   },
+   "chatbot_conditionLabelEndsWith": {
+      "message": "से समाप्त होता है"
+   },
+   "chatbot_conditionLabelEquals": {
+      "message": "बराबर है"
+   },
+   "chatbot_conditionLabelStartsWith": {
+      "message": "से शुरू होता है"
+   },
+   "chatbot_conditionModalTitle": {
+      "message": "शर्त जोड़ें"
+   },
+   "chatbot_conditionTypeContains": {
+      "message": "शब्द शामिल हैं"
+   },
+   "chatbot_conditionTypeEndsWith": {
+      "message": "से समाप्त होता है"
+   },
+   "chatbot_conditionTypeEquals": {
+      "message": "शब्द बराबर है"
+   },
+   "chatbot_conditionTypeLabel": {
+      "message": "शर्त का प्रकार"
+   },
+   "chatbot_conditionTypeStartsWith": {
+      "message": "से शुरू होता है"
+   },
+   "chatbot_conditionValueDescription": {
+      "message": "संदेश में पूरा होने वाला शब्द या वाक्यांश दर्ज करें"
+   },
+   "chatbot_conditionValueLabel": {
+      "message": "शब्द या वाक्यांश"
+   },
+   "chatbot_conditionValuePlaceholder": {
+      "message": "उदा: नमस्ते, कीमत, जानकारी"
+   },
+   "chatbot_conditions": {
+      "message": "शर्तें"
+   },
+   "chatbot_conditionsDescription": {
+      "message": "आने वाले संदेशों के साथ जांची जाने वाली शर्तें"
+   },
+   "chatbot_conditionsLabel": {
+      "message": "शर्तें"
+   },
+   "chatbot_conditionsLogic": {
+      "message": "शर्तों का तर्क:"
+   },
+   "chatbot_conditionsLogicAnd": {
+      "message": "और (सभी)"
+   },
+   "chatbot_conditionsLogicAndDesc": {
+      "message": "✓ सभी शर्तें पूरी होनी चाहिए"
+   },
+   "chatbot_conditionsLogicOr": {
+      "message": "या (कोई भी)"
+   },
+   "chatbot_conditionsLogicOrDesc": {
+      "message": "✓ कम से कम एक शर्त पूरी होनी चाहिए"
+   },
+   "chatbot_confirmDelete": {
+      "message": "इस स्वचालित उत्तर को हटाएं?"
+   },
+   "chatbot_confirmDeleteTitle": {
+      "message": "हटाने की पुष्टि करें"
+   },
+   "chatbot_createButton": {
+      "message": "स्वचालित उत्तर बनाएं"
+   },
+   "chatbot_delay": {
+      "message": "विलंब"
+   },
+   "chatbot_delayDescription": {
+      "message": "इस स्वचालित उत्तर को निष्पादित करने के लिए विलंब दें (सेकंड में)"
+   },
+   "chatbot_delayLabel": {
+      "message": "विलंब"
+   },
+   "chatbot_emptyDescription": {
+      "message": "विशिष्ट शर्तों के साथ चैट का स्वचालित रूप से जवाब दें"
+   },
+   "chatbot_emptyTitle": {
+      "message": "खाली स्वचालित उत्तर"
+   },
+   "chatbot_modalTitle": {
+      "message": "स्वचालित उत्तर बनाएं"
+   },
+   "chatbot_noTitle": {
+      "message": "कोई शीर्षक नहीं"
+   },
+   "chatbot_save": {
+      "message": "सहेजें"
+   },
+   "chatbot_title": {
+      "message": "चैटबॉट"
+   },
+   "chatbot_titleDescription": {
+      "message": "इस स्वचालित उत्तर को याद रखने में आसान बनाने के लिए एक लेबल असाइन करें।"
+   },
+   "chatbot_titleLabel": {
+      "message": "शीर्षक"
+   },
+   "chatbot_titlePlaceholder": {
+      "message": "इसे एक शीर्षक दें"
+   },
+   "common_add": {
+      "message": "जोड़ें"
+   },
+   "common_cancel": {
+      "message": "रद्द करें"
+   },
+   "common_close": {
+      "message": "बंद करें"
+   },
+   "common_delete": {
+      "message": "हटाएं"
+   },
+   "common_edit": {
+      "message": "संपादित करें"
+   },
+   "common_error": {
+      "message": "त्रुटि"
+   },
+   "common_important": {
+      "message": "महत्वपूर्ण"
+   },
+   "common_loading": {
+      "message": "लोड हो रहा है..."
+   },
+   "common_save": {
+      "message": "सहेजें"
+   },
+   "common_search": {
+      "message": "खोजें"
+   },
+   "common_success": {
+      "message": "सफलता"
+   },
+   "duplicateContact_addSelected": {
+      "message": "चयनित जोड़ें"
+   },
+   "duplicateContact_cancel": {
+      "message": "रद्द करें"
+   },
+   "duplicateContact_inMyContacts": {
+      "message": "मेरे संपर्कों में"
+   },
+   "duplicateContact_info": {
+      "message": "मिले"
+   },
+   "duplicateContact_infoCount": {
+      "message": "संपर्क समान फोन नंबर के साथ।"
+   },
+   "duplicateContact_noName": {
+      "message": "कोई नाम नहीं"
+   },
+   "duplicateContact_selectPrompt": {
+      "message": "कृपया चुनें कि आप किसे जोड़ना चाहते हैं:"
+   },
+   "duplicateContact_source": {
+      "message": "स्रोत"
+   },
+   "duplicateContact_title": {
+      "message": "डुप्लिकेट संपर्क का पता चला"
+   },
+   "emojiPicker_addButton": {
+      "message": "जोड़ें"
+   },
+   "emojiPicker_noSelection": {
+      "message": "इमोजी चुनें"
+   },
+   "flowEditor_questionResponseOutput": {
+      "message": "उपयोगकर्ता ने प्रतिक्रिया दी"
+   },
+   "flowEditor_questionTimeoutOutput": {
+      "message": "उपयोगकर्ता ने समय पर प्रतिक्रिया नहीं दी"
+   },
+   "flowEditor_responseOutput": {
+      "message": "प्रतिक्रिया"
+   },
+   "flowEditor_timeoutOutput": {
+      "message": "टाइमआउट"
+   },
+   "flowEditor_validation_apiKeyRequired": {
+      "message": "API कुंजी आवश्यक है"
+   },
+   "flowEditor_validation_audioRequired": {
+      "message": "ऑडियो URL आवश्यक है"
+   },
+   "flowEditor_validation_casesRequired": {
+      "message": "कम से कम एक केस होना चाहिए"
+   },
+   "flowEditor_validation_dateRequired": {
+      "message": "तारीख आवश्यक है"
+   },
+   "flowEditor_validation_durationRequired": {
+      "message": "अवधि 0 से अधिक होनी चाहिए"
+   },
+   "flowEditor_validation_imageRequired": {
+      "message": "छवि URL आवश्यक है"
+   },
+   "flowEditor_validation_infiniteLoop": {
+      "message": "अनंत लूप का पता चला"
+   },
+   "flowEditor_validation_infiniteLoopMessage": {
+      "message": "प्रवाह में एक अनंत लूप का पता चला है। कृपया कनेक्शन की समीक्षा करें ताकि प्रवाह अपने आप पर वापस न आए।"
+   },
+   "flowEditor_validation_listNameRequired": {
+      "message": "सूची नाम आवश्यक है"
+   },
+   "flowEditor_validation_messageRequired": {
+      "message": "संदेश आवश्यक है"
+   },
+   "flowEditor_validation_operatorRequired": {
+      "message": "ऑपरेटर आवश्यक है"
+   },
+   "flowEditor_validation_optionsRequired": {
+      "message": "कम से कम एक विकल्प होना चाहिए"
+   },
+   "flowEditor_validation_promptRequired": {
+      "message": "प्रॉम्प्ट आवश्यक है"
+   },
+   "flowEditor_validation_providerRequired": {
+      "message": "AI प्रदाता आवश्यक है"
+   },
+   "flowEditor_validation_questionRequired": {
+      "message": "प्रश्न आवश्यक है"
+   },
+   "flowEditor_validation_sheetNameRequired": {
+      "message": "शीट नाम आवश्यक है"
+   },
+   "flowEditor_validation_sourceVariableRequired": {
+      "message": "स्रोत चर आवश्यक है"
+   },
+   "flowEditor_validation_spreadsheetRequired": {
+      "message": "स्प्रेडशीट ID आवश्यक है"
+   },
+   "flowEditor_validation_summaryRequired": {
+      "message": "सारांश आवश्यक है"
+   },
+   "flowEditor_validation_targetFlowRequired": {
+      "message": "लक्ष्य प्रवाह चुनना आवश्यक है"
+   },
+   "flowEditor_validation_title": {
+      "message": "सत्यापन त्रुटियाँ"
+   },
+   "flowEditor_validation_titleRequired": {
+      "message": "शीर्षक आवश्यक है"
+   },
+   "flowEditor_validation_urlRequired": {
+      "message": "URL आवश्यक है"
+   },
+   "flowEditor_validation_validationTypeRequired": {
+      "message": "सत्यापन प्रकार चुनना आवश्यक है"
+   },
+   "flowEditor_validation_variable1Required": {
+      "message": "चर 1 आवश्यक है"
+   },
+   "flowEditor_validation_variableRequired": {
+      "message": "चर नाम आवश्यक है"
+   },
+   "flowNode_formatSelectOne": {
+      "message": "एक चुनें"
+   },
+   "flowNode_questionTimeout": {
+      "message": "प्रतिक्रिया की प्रतीक्षा करें"
+   },
+   "flowNode_questionTimeoutDescription": {
+      "message": "यदि उपयोगकर्ता इस समय में प्रतिक्रिया नहीं देता है, तो टाइमआउट आउटपुट ब्लॉक निष्पादित किया जाएगा"
+   },
+   "flowNode_questionTimeoutMinute": {
+      "message": "मिनट"
+   },
+   "flowNode_questionTimeoutMinutes": {
+      "message": "मिनट"
+   },
+   "flowNode_regexTestInvalid": {
+      "message": "अमान्य regex पैटर्न"
+   },
+   "flowNode_regexTestMatch": {
+      "message": "पैटर्न से मेल खाता है"
+   },
+   "flowNode_regexTestNoMatch": {
+      "message": "पैटर्न से मेल नहीं खाता"
+   },
+   "flowNode_regexTestPlaceholder": {
+      "message": "ABC-1234"
+   },
+   "flowNode_regexTestText": {
+      "message": "परीक्षण पाठ"
+   },
+   "flowNode_validationFormatDesc": {
+      "message": "फोन, नंबर, ईमेल, URL के लिए"
+   },
+   "flowNode_validationLengthDesc": {
+      "message": "वर्णों की संख्या की जांच करता है"
+   },
+   "flowNode_validationRangeDesc": {
+      "message": "जांचता है कि संख्या न्यूनतम और अधिकतम के बीच है"
+   },
+   "flowNode_validationRegexDesc": {
+      "message": "कस्टम पैटर्न का उपयोग करता है"
+   },
+   "flowNode_validationSelectOne": {
+      "message": "एक चुनें"
+   },
+   "flowNode_validationTransformDesc": {
+      "message": "टेक्स्ट को संशोधित करता है (अपरकेस, बदलें, आदि)"
+   },
+   "kanban_add": {
+      "message": "जोड़ें"
+   },
+   "kanban_added": {
+      "message": "जोड़ा गया"
+   },
+   "kanban_columnColor": {
+      "message": "रंग"
+   },
+   "kanban_columnName": {
+      "message": "नाम"
+   },
+   "kanban_columnNameHint": {
+      "message": "नाम सूची के साथ सिंक होता है"
+   },
+   "kanban_configure": {
+      "message": "कॉन्फ़िगर करें"
+   },
+   "kanban_confirmRemoveContact": {
+      "message": "इस संपर्क को सूची से हटाएं?"
+   },
+   "kanban_confirmRemoveList": {
+      "message": "इस सूची को कानबान से हटाएं?"
+   },
+   "kanban_contactMoved": {
+      "message": "संपर्क सफलतापूर्वक स्थानांतरित"
+   },
+   "kanban_contactRemoved": {
+      "message": "संपर्क सूची से हटाया गया"
+   },
+   "kanban_dragToReorder": {
+      "message": "पुनर्व्यवस्थित करने के लिए खींचें"
+   },
+   "kanban_editColumn": {
+      "message": "कॉलम संपादित करें"
+   },
+   "kanban_emptyColumn": {
+      "message": "संपर्क यहाँ खींचें"
+   },
+   "kanban_errorLoadingLists": {
+      "message": "सूचियाँ लोड करने में त्रुटि"
+   },
+   "kanban_errorMovingContact": {
+      "message": "संपर्क स्थानांतरित करने में त्रुटि"
+   },
+   "kanban_errorRemovingContact": {
+      "message": "संपर्क हटाने में त्रुटि"
+   },
+   "kanban_listAdded": {
+      "message": "सूची कानबान में जोड़ी गई"
+   },
+   "kanban_listAlreadyAdded": {
+      "message": "यह सूची पहले से कानबान में है"
+   },
+   "kanban_listRemoved": {
+      "message": "सूची कानबान से हटाई गई"
+   },
+   "kanban_noColumns": {
+      "message": "कोई कॉलम कॉन्फ़िगर नहीं किया गया"
+   },
+   "kanban_noColumnsDesc": {
+      "message": "अपने कानबान में सूचियाँ जोड़ने के लिए \"कॉन्फ़िगर करें\" पर क्लिक करें"
+   },
+   "kanban_removeColumn": {
+      "message": "कॉलम हटाएं"
+   },
+   "kanban_removeContact": {
+      "message": "संपर्क हटाएं"
+   },
+   "kanban_search": {
+      "message": "संपर्क खोजें..."
+   },
+   "kanban_selectLists": {
+      "message": "अपनी फ़नल के लिए सूचियाँ चुनें"
+   },
+   "kanban_sendFlow": {
+      "message": "फ्लो"
+   },
+   "kanban_sendMessage": {
+      "message": "संदेश"
+   },
+   "kanban_sendTemplate": {
+      "message": "टेम्पलेट"
+   },
+   "kanban_subtitle": {
+      "message": "अपनी बिक्री फ़नल प्रबंधित करें"
+   },
+   "kanban_title": {
+      "message": "कान्बन फ़नल"
+   },
+   "lists_kanban": {
+      "message": "कानबान"
+   },
+   "lists_new": {
+      "message": "नई सूची"
+   },
+   "messaging_vipContactsLimit": {
+      "message": "निःशुल्क उपयोगकर्ता अधिकतम 50 संपर्क चुन सकते हैं। असीमित संपर्कों के लिए VIP में अपग्रेड करें।"
+   },
+   "messaging_vipMessagesLimit": {
+      "message": "निःशुल्क उपयोगकर्ता अधिकतम 2 संदेश जोड़ सकते हैं। असीमित संदेशों के लिए VIP में अपग्रेड करें।"
+   },
+   "sidebar_account": {
+      "message": "खाता"
+   },
+   "sidebar_chatbot": {
+      "message": "चैटबॉट"
+   },
+   "sidebar_help": {
+      "message": "मदद"
+   },
+   "sidebar_kanban": {
+      "message": "कानबान"
+   },
+   "sidebar_lists": {
+      "message": "सूचियाँ"
+   },
+   "sidebar_messaging": {
+      "message": "संदेश"
+   },
+   "sidebar_settings": {
+      "message": "सेटिंग्स"
+   },
+   "sidebar_templates": {
+      "message": "टेम्पलेट"
+   },
+   "txt_chrome_extension_description": {
+      "message": "WhatsApp Marketing Inmobiliario + IA para captar y cerrar más con flujos, envíos humanizados y método SPI-PRO."
+   },
+   "txt_chrome_extension_name": {
+      "message": "Bot OnFire PRO - WhatsApp Marketing Inmobiliario"
+   }
+}

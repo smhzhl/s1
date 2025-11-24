@@ -1,0 +1,302 @@
+{
+  "faq_q1": {
+    "message": "¿Cómo envío mensajes masivos sin ser baneado?"
+  },
+  "faq_a1": {
+    "message": "Para evitar baneos, sigue estos consejos:\n\n1. Ve a Configuración y usa las \"Configuraciones Predeterminadas Anti-Baneo\"\n2. Si tu cuenta es nueva (< 3 meses), usa \"Cuenta Nueva (Máxima Seguridad)\"\n3. Configura pausas entre contactos (mínimo 4-8 segundos)\n4. Usa envíos por lotes (10-15 contactos por lote)\n5. Pausa entre lotes (60 segundos mínimo)\n6. No envíes más de 100-150 mensajes por día en cuentas nuevas\n7. Varía tus mensajes usando variables como [[palabra1|palabra2]]"
+  },
+  "faq_q2": {
+    "message": "¿Cómo funcionan las variables en los mensajes?"
+  },
+  "faq_a2": {
+    "message": "Puedes usar varias variables:\n\n• {{1}} o {{nombre}} - Nombre del contacto\n• {{phone}} o {{telefono}} - Número de teléfono\n• {{date}} o {{fecha}} - Fecha actual\n• {{time}} - Hora actual\n• {{day}} - Día de la semana\n• [[palabra1|palabra2|palabra3]] - Palabras aleatorias\n• [[EMOJI:😊|🎉|❤️]] - Emojis aleatorios\n• {{greeting:Buenos días|Buenas tardes|Buenas noches}} - Saludo según hora\n• {{counter:1}} - Contador incremental\n• [[RAND]] - ID único aleatorio"
+  },
+  "faq_q3": {
+    "message": "¿Cómo creo un Flow conversacional?"
+  },
+  "faq_a3": {
+    "message": "1. Ve a la sección \"Flujos\"\n2. Haz click en \"Crear Flujo\"\n3. Arrastra bloques desde el menú izquierdo:\n   • Mensaje - Enviar texto\n   • Pregunta - Capturar respuesta en variable\n   • Menú - Opciones múltiples\n   • Imagen/Audio - Enviar archivos\n   • IA - Conversación con ChatGPT/Claude/Gemini\n   • Condición - Bifurcar según respuesta\n   • Webhook - Llamar a API externa\n4. Conecta los bloques arrastrando desde los puntos\n5. Configura el trigger (palabras clave o por defecto)\n6. Guarda y activa el flow"
+  },
+  "faq_q4": {
+    "message": "¿Cómo importo contactos desde Excel/CSV?"
+  },
+  "faq_a4": {
+    "message": "1. Ve a \"Listas\" y crea una nueva lista\n2. Click en \"Importar\"\n3. Selecciona tu archivo Excel (.xlsx) o CSV\n4. El archivo debe tener 2 columnas:\n   - Columna A: Nombre\n   - Columna B: Teléfono (con código de país)\n5. Ejemplo de formato:\n   Juan Pérez | +34612345678\n   María García | +573001234567\n6. Los contactos se importarán automáticamente\n\nNota: Los números deben incluir código de país sin espacios ni guiones"
+  },
+  "faq_q5": {
+    "message": "¿Qué es la lista de Excluidos y cómo funciona?"
+  },
+  "faq_a5": {
+    "message": "La lista de Excluidos es especial:\n\n• Se crea automáticamente al instalar\n• Los contactos en esta lista NO recibirán mensajes masivos\n• Se aplica automáticamente a todos los envíos\n• Útil para excluir clientes VIP, competencia, o números que reportaron spam\n• Para agregar: Ve a Listas → Excluidos → Agregar contacto\n• Los flows y respuestas automáticas también respetan esta lista"
+  },
+  "faq_q6": {
+    "message": "¿Cómo configuro el Chatbot con IA?"
+  },
+  "faq_a6": {
+    "message": "Para usar IA en flows:\n\n1. Obtén una API Key:\n   • OpenAI (GPT): platform.openai.com\n   • Anthropic (Claude): console.anthropic.com\n   • Google (Gemini): makersuite.google.com\n   • DeepSeek: platform.deepseek.com\n\n2. En tu Flow, agrega un bloque \"IA\"\n3. Selecciona el proveedor y modelo\n4. Pega tu API Key\n5. Escribe el System Prompt (instrucciones para la IA)\n6. Configura temperatura (0.7 recomendado)\n7. Conecta el bloque y activa el flow\n\nLa IA recordará la conversación hasta que el usuario deje de escribir por 10 minutos"
+  },
+  "faq_q7": {
+    "message": "¿Cómo programo mensajes para enviar más tarde?"
+  },
+  "faq_a7": {
+    "message": "1. Ve a \"Calendario\" en el menú\n2. Click en una fecha/hora futura\n3. Selecciona tipo de evento:\n   • Enviar Mensaje - Programar envío masivo\n   • Recordatorio - Te notificará a esa hora\n   • Tarea - Para gestión personal\n4. Configura tu mensaje y contactos\n5. Guarda el evento\n\nCuando llegue la hora, el mensaje se enviará automáticamente si WhatsApp Web está abierto"
+  },
+  "faq_q8": {
+    "message": "¿Por qué veo información en mis mensajes?"
+  },
+  "faq_a8": {
+    "message": "Plan GRATIS:\n• Primeros 120 mensajes: SIN información\n• Siguientes 80 mensajes: CON información al final\n• Después de 200: Solo 20 mensajes cada 24h con información\n\nLa información es:\n\"💎 Envía mensajes ilimitados sin información\n🚀 Actualiza a VIP en Wasubo\"\n\nPara eliminarla:\n• Actualiza a VIP (desde $20/mes)\n• Mensajes ilimitados sin información\n• Todas las funciones premium desbloqueadas"
+  },
+  "faq_q9": {
+    "message": "¿Cómo uso Google Sheets con los Flows?"
+  },
+  "faq_a9": {
+    "message": "Usuarios VIP pueden:\n\n1. En un Flow, agrega bloque \"Google Sheets\"\n2. Autoriza el acceso a tu cuenta Google\n3. Selecciona tu hoja de cálculo\n4. Elige la acción:\n   • Agregar fila - Guardar datos del contacto\n   • Buscar - Consultar información\n   • Actualizar - Modificar datos existentes\n5. Mapea las variables del flow a las columnas\n\nEjemplo: Guardar nombre, teléfono y respuestas de un formulario en Sheets automáticamente"
+  },
+  "faq_q10": {
+    "message": "¿Cómo hago backup de mis datos?"
+  },
+  "faq_a10": {
+    "message": "Función VIP para Backup/Restauración:\n\n1. Ve a Configuración\n2. Sección \"Datos del dispositivo\"\n3. Click en \"Descargar copia de seguridad\"\n4. Se descarga archivo JSON con:\n   • Todas tus plantillas\n   • Todas tus listas de contactos\n   • Respuestas automáticas configuradas\n   • Configuraciones personalizadas\n\nPara restaurar:\n1. Click en \"Restaurar configuración\"\n2. Selecciona tu archivo de backup\n3. Todos los datos se importarán automáticamente"
+  },
+  "faq_q11": {
+    "message": "¿Cómo envío mensajes de audio/voz?"
+  },
+  "faq_a11": {
+    "message": "Función VIP:\n\n1. En Mensajería, click en botón \"🎤 Audio\"\n2. Opciones:\n   • Grabar - Graba tu voz directamente\n   • Subir - Selecciona archivo MP3/OGG\n3. Los audios se envían como notas de voz\n4. Simula comportamiento humano (estado \"grabando\")\n\nTambién puedes usar audios en Flows y Plantillas"
+  },
+  "faq_q12": {
+    "message": "¿Qué hacer si mi cuenta fue baneada?"
+  },
+  "faq_a12": {
+    "message": "Si WhatsApp bloqueó tu número:\n\n1. PREVENCIÓN es clave:\n   • Usa las configuraciones anti-baneo\n   • No envíes más de 150 mensajes/día en cuentas nuevas\n   • Aumenta pausas entre contactos\n   • Usa envíos por lotes pequeños\n\n2. Si ya fuiste baneado:\n   • Ban temporal (24-48h): Espera y reduce envíos\n   • Ban permanente: Contacta soporte de WhatsApp\n   • No uses el mismo número para spam masivo\n\n3. Para cuentas nuevas:\n   • Usa \"Cuenta Nueva\" en configs predeterminadas\n   • Envía máximo 50 mensajes/día la primera semana\n   • Aumenta gradualmente cada semana"
+  },
+  "faq_q13": {
+    "message": "¿Cómo funciona el sistema de Webhooks?"
+  },
+  "faq_a13": {
+    "message": "Usuarios VIP pueden integrar APIs:\n\n1. En un Flow, agrega bloque \"Webhook\"\n2. Configura:\n   • URL de tu API\n   • Método (GET/POST)\n   • Headers (si necesitas autenticación)\n   • Body template con variables\n3. El webhook enviará los datos y recibirá respuesta\n4. Puedes guardar la respuesta en variables\n5. Usar esas variables en mensajes siguientes\n\nEjemplo: Consultar stock de productos, verificar pagos, registrar leads en tu CRM"
+  },
+  "faq_q14": {
+    "message": "¿Cómo personalizo las configuraciones de envío?"
+  },
+  "faq_a14": {
+    "message": "En Configuración encontrarás:\n\n1. Envíos por lotes:\n   • Contactos por lote (10-20 recomendado)\n   • Pausa entre lotes (30-120 segundos)\n\n2. Pausar entre contactos:\n   • Mínimo: 2-8 segundos\n   • Máximo: 4-15 segundos\n   • CRÍTICO para evitar baneos\n\n3. Pausar entre mensajes:\n   • Cuando envías varios mensajes al mismo contacto\n   • Mínimo: 1-3 segundos\n   • Máximo: 2-6 segundos\n\nTODAS estas configuraciones son esenciales para prevenir baneos"
+  },
+  "faq_q15": {
+    "message": "¿Cómo contacto con soporte técnico?"
+  },
+  "faq_a15": {
+    "message": "Varias formas de obtener ayuda:\n\n1. Desde esta sección:\n   • Escribe tu consulta arriba\n   • Click en \"Enviar a Soporte\"\n   • Se abrirá WhatsApp con el mensaje\n\n2. WhatsApp directo:\n   • Mensaje a nuestro soporte oficial\n   • Horario: Lun-Vie 9am-6pm (GMT-5)\n\n3. Usuarios VIP:\n   • Soporte prioritario 24/7\n   • Respuesta en menos de 2 horas\n\n4. Recursos:\n   • Documentación completa\n   • Grupo de comunidad (próximamente)"
+  },
+  "faq_q16": {
+    "message": "¿Cómo creo y uso plantillas de mensajes?"
+  },
+  "faq_a16": {
+    "message": "Las plantillas te ahorran tiempo:\n\n1. Ve a \"Plantillas\" en el menú\n2. Click en \"Nueva Plantilla\"\n3. Dale un nombre descriptivo\n4. Escribe tu mensaje con variables:\n   • Usa {{nombre}}, {{phone}}, {{fecha}}\n   • Agrega palabras aleatorias [[hola|buenos días]]\n   • Incluye emojis variables [[EMOJI:😊|🎉]]\n5. Guarda la plantilla\n\nPara usar:\n• En Mensajería, click \"Agregar plantilla\"\n• Selecciona tu plantilla\n• Se insertará automáticamente\n• Las variables se reemplazarán al enviar\n\nTip: Crea plantillas para saludos, seguimientos, ofertas, recordatorios"
+  },
+  "faq_q17": {
+    "message": "¿Qué son las Listas de Contactos y cómo las uso?"
+  },
+  "faq_a17": {
+    "message": "Las Listas organizan tus contactos:\n\n1. Crear lista:\n   • Ve a \"Listas\" → \"Nueva Lista\"\n   • Dale un nombre (ej: \"Clientes VIP\", \"Leads Enero\")\n   • Agrega descripción opcional\n\n2. Importar contactos:\n   • Desde WhatsApp (contactos, grupos, etiquetas)\n   • Desde CSV/Excel con variables personalizadas\n   • Manualmente uno por uno\n\n3. Variables personalizadas:\n   • Importa columnas extras: email, ciudad, edad\n   • Usa en mensajes: {{3}}, {{4}}, {{5}}...\n   • Personaliza masivamente\n\n4. Gestión:\n   • Edita contactos individuales\n   • Exporta a CSV\n   • Elimina duplicados\n   • Combina listas\n\nLista \"Excluidos\" es especial: contactos ahí NO reciben mensajes masivos"
+  },
+  "faq_q18": {
+    "message": "¿Cómo funciona el contador de mensajes y límites?"
+  },
+  "faq_a18": {
+    "message": "Sistema de conteo:\n\nPlan GRATIS:\n• Primeros 120 mensajes: Sin información\n• Siguientes 80 mensajes: Con información \n• Total: 200 mensajes\n• Después: 20 mensajes cada 24h\n• Contador se reinicia cada 24h\n\nPlan VIP:\n• Mensajes ilimitados\n• Sin información\n• Sin restricciones\n\nEl contador incluye:\n✅ Mensajes masivos\n✅ Respuestas automáticas\n✅ Flows conversacionales\n✅ Mensajes programados\n\nNo cuenta:\n❌ Mensajes manuales normales\n❌ Mensajes de prueba\n❌ Mensajes a soporte\n\nVer contador: Configuración → \"Mensajes enviados hoy\""
+  },
+  "faq_q19": {
+    "message": "¿Cómo uso las respuestas automáticas (Chatbot)?"
+  },
+  "faq_a19": {
+    "message": "Configura respuestas automáticas:\n\n1. Ve a \"Chatbot\"\n2. Click \"Nueva Respuesta\"\n3. Configura:\n   • Palabras clave (ej: \"precio\", \"horario\", \"info\")\n   • Mensaje de respuesta\n   • Activa/desactiva cuando quieras\n\n4. Opciones avanzadas:\n   • Responder solo a nuevos chats\n   • Responder solo fuera de horario\n   • Excluir grupos\n   • Excluir contactos guardados\n\n5. Variables disponibles:\n   • {{nombre}} - Nombre del contacto\n   • {{hora}} - Hora actual\n   • {{fecha}} - Fecha actual\n\nTip: Crea respuestas para:\n• Preguntas frecuentes\n• Horarios de atención\n• Precios y catáologos\n• Mensajes fuera de horario\n• Respuestas de ausencia"
+  },
+  "faq_q20": {
+    "message": "¿Cómo envío imágenes y archivos masivamente?"
+  },
+  "faq_a20": {
+    "message": "Envío de multimedia:\n\n1. En Mensajería:\n   • Click en botón \"📷 Imagen\"\n   • Selecciona archivo (JPG, PNG, GIF)\n   • Agrega caption/texto opcional\n   • El archivo se enviará a todos\n\n2. Formatos soportados:\n   • Imágenes: JPG, PNG, GIF, WEBP\n   • Videos: MP4, AVI (máx 16MB)\n   • Audios: MP3, OGG, M4A\n   • Documentos: PDF, DOCX, XLSX\n\n3. Tips:\n   • Comprime imágenes grandes (<5MB)\n   • Videos cortos funcionan mejor\n   • Usa audios para mensajes personales\n   • PDFs para catálogos/menús\n\n4. Función VIP:\n   • Envía diferentes imágenes por contacto\n   • Usa variables en captions\n   • Graba audios personalizados"
+  },
+  "faq_q21": {
+    "message": "¿Qué es el Calendario y cómo programo envíos?"
+  },
+  "faq_a21": {
+    "message": "El Calendario te permite programar:\n\n1. Tipos de eventos:\n   • Envío de Mensaje - Envío masivo programado\n   • Recordatorio - Notificación personal\n   • Tarea - Gestión de pendientes\n\n2. Programar envío:\n   • Click en fecha/hora futura\n   • Selecciona \"Enviar Mensaje\"\n   • Configura destinatarios (lista o contactos)\n   • Escribe tu mensaje\n   • Guarda el evento\n\n3. Vistas disponibles:\n   • Mes - Vista general\n   • Semana - Detalle semanal\n   • Día - Hora por hora\n   • Lista - Todos los eventos\n\n4. Importante:\n   • WhatsApp Web debe estar abierto\n   • La extensión debe estar activa\n   • Puedes editar/cancelar antes del envío\n   • Recibirás notificación al enviar"
+  },
+  "faq_q22": {
+    "message": "¿Cómo funcionan los bloques de IA en Flows?"
+  },
+  "faq_a22": {
+    "message": "Integra IA conversacional:\n\n1. Proveedores disponibles:\n   • OpenAI (GPT-3.5, GPT-4, GPT-4o)\n   • Anthropic (Claude 3 Opus, Sonnet, Haiku)\n   • Google (Gemini Pro, Gemini Ultra)\n   • DeepSeek (DeepSeek Chat)\n\n2. Configuración:\n   • Obtén API Key del proveedor\n   • Pega en el bloque IA\n   • Escribe System Prompt (instrucciones)\n   • Ajusta temperatura (creatividad)\n\n3. System Prompt ejemplo:\n\"Eres un asistente de ventas de [TU EMPRESA]. Responde preguntas sobre productos, precios y envíos. Sé amable y profesional. Si no sabes algo, deriva al vendedor humano.\"\n\n4. La IA recuerda:\n   • Toda la conversación\n   • Respuestas previas del usuario\n   • Variables capturadas\n   • Contexto hasta 10 min de inactividad\n\n5. Costos:\n   • Pagas directamente al proveedor\n   • GPT-3.5: ~$0.002 por conversación\n   • Claude: ~$0.01 por conversación\n   • Gemini: Gratis hasta cierto límite"
+  },
+  "faq_q23": {
+    "message": "¿Cómo uso variables personalizadas en CSV?"
+  },
+  "faq_a23": {
+    "message": "Variables personalizadas potentes:\n\n1. Formato CSV:\nNumber,Name,Variable1,Variable2,Variable3\n573001234567,Juan Pérez,juan@email.com,Premium,Bogotá\n573007654321,María López,maria@email.com,Basic,Medellín\n\n2. Uso en mensajes:\n   • {{1}} o {{phone}} = Teléfono\n   • {{2}} o {{nombre}} = Nombre\n   • {{3}} = Variable1 (email)\n   • {{4}} = Variable2 (plan)\n   • {{5}} = Variable3 (ciudad)\n\n3. Ejemplo de mensaje:\n\"Hola {{nombre}}! 👋\n\nTu plan {{4}} está activo.\nEnviaremos el pedido a {{5}}.\n\nConfirmación al email: {{3}}\"\n\n4. Tips:\n   • Usa hasta 10 variables personalizadas\n   • Nombres de columnas descriptivos\n   • Sin espacios en valores\n   • Exporta e importa entre listas"
+  },
+  "faq_q24": {
+    "message": "¿Qué son los Webhooks y cómo los uso?"
+  },
+  "faq_a24": {
+    "message": "Webhooks conectan con APIs externas (VIP):\n\n1. Casos de uso:\n   • Consultar stock en tu sistema\n   • Verificar pagos en pasarela\n   • Registrar leads en CRM\n   • Enviar datos a Google Sheets\n   • Validar códigos de descuento\n\n2. Configuración:\n   • URL de tu API\n   • Método: GET o POST\n   • Headers (autenticación)\n   • Body con variables del flow\n\n3. Ejemplo POST:\nURL: https://api.tuempresa.com/leads\nBody:\n{\n  \"nombre\": \"{{nombre}}\",\n  \"telefono\": \"{{phone}}\",\n  \"email\": \"{{email}}\",\n  \"interes\": \"{{producto}}\"\n}\n\n4. Respuesta:\n   • Guarda respuesta en variable\n   • Usa en mensajes siguientes\n   • Bifurca según resultado\n\n5. Seguridad:\n   • Usa HTTPS siempre\n   • Tokens de autenticación\n   • Valida datos recibidos"
+  },
+  "faq_q25": {
+    "message": "¿Cómo evito duplicados al importar contactos?"
+  },
+  "faq_a25": {
+    "message": "Sistema inteligente de duplicados:\n\n1. Detección automática:\n   • Al importar, detecta números repetidos\n   • Compara con contactos existentes\n   • Muestra modal de selección\n\n2. Opciones al encontrar duplicado:\n   • Mantener existente (conserva datos actuales)\n   • Reemplazar con nuevo (actualiza datos)\n   • Ver diferencias antes de decidir\n\n3. Prevención:\n   • Limpia tu CSV antes de importar\n   • Usa formato consistente de números\n   • Incluye código de país siempre\n\n4. Limpieza manual:\n   • Ve a tu lista\n   • Busca contactos duplicados\n   • Elimina o fusiona manualmente\n\n5. Exportar sin duplicados:\n   • Al exportar, se eliminan automáticamente\n   • Un solo registro por número\n   • Mantiene datos más recientes"
+  },
+  "faq_q26": {
+    "message": "¿Cómo funciona el sistema de pausas y delays?"
+  },
+  "faq_a26": {
+    "message": "Pausas críticas para evitar baneos:\n\n1. Pausa entre contactos:\n   • Tiempo entre envío a cada persona\n   • Mínimo: 4-8 segundos\n   • Recomendado: 6-12 segundos\n   • Cuentas nuevas: 10-15 segundos\n\n2. Pausa entre mensajes:\n   • Cuando envías varios mensajes al mismo contacto\n   • Mínimo: 1-3 segundos\n   • Simula escritura humana\n\n3. Pausa entre lotes:\n   • Divide envíos en grupos pequeños\n   • Lote: 10-15 contactos\n   • Pausa: 60-120 segundos entre lotes\n   • Esencial para envíos grandes\n\n4. Estados de WhatsApp:\n   • \"escribiendo...\" antes de mensaje\n   • \"grabando audio...\" antes de audio\n   • \"en línea\" durante envío\n   • Todo automático y natural\n\n5. Configuraciones predeterminadas:\n   • Cuenta Nueva: Máxima seguridad\n   • Cuenta Establecida: Balance\n   • Cuenta Antigua: Más rápido\n   • Personalizada: Tú decides"
+  },
+  "faq_q27": {
+    "message": "¿Cómo uso el bloque de Menú en Flows?"
+  },
+  "faq_a27": {
+    "message": "Menús interactivos en Flows:\n\n1. Crear menú:\n   • Arrastra bloque \"Menú\"\n   • Escribe pregunta/título\n   • Agrega opciones (mínimo 2)\n\n2. Configurar opciones:\n   • Texto de la opción (ej: \"Ver precios\")\n   • Emoji opcional (ej: 💰)\n   • Conecta a siguiente bloque\n   • Cada opción puede ir a diferente ruta\n\n3. Ejemplo:\n\"¿Qué te interesa?\n1️⃣ Ver productos\n2️⃣ Consultar precios\n3️⃣ Hablar con vendedor\n4️⃣ Horarios de atención\"\n\n4. Validación:\n   • Solo acepta números de opciones\n   • Mensaje de error si responde mal\n   • Reintentos configurables\n\n5. Tips:\n   • Máximo 9 opciones\n   • Textos cortos y claros\n   • Usa emojis para destacar\n   • Opción \"Volver al menú\" útil"
+  },
+  "faq_q28": {
+    "message": "¿Cómo funcionan las condiciones en Flows?"
+  },
+  "faq_a28": {
+    "message": "Bifurca conversaciones con condiciones:\n\n1. Tipos de condiciones:\n   • Contiene texto\n   • Es igual a\n   • Es mayor/menor que\n   • Está vacío\n   • Expresión regular\n\n2. Ejemplo simple:\nSI {{respuesta}} contiene \"sí\"\n  → Enviar catálogo\nSI NO\n  → Preguntar por qué no le interesa\n\n3. Ejemplo avanzado:\nSI {{edad}} es mayor que 18\n  Y {{ciudad}} es igual a \"Bogotá\"\n  → Ofrecer promoción local\nSI NO\n  → Ofrecer promoción general\n\n4. Variables disponibles:\n   • Respuestas capturadas\n   • Variables de CSV\n   • {{phone}}, {{nombre}}\n   • Respuestas de webhooks\n\n5. Operadores:\n   • Y (AND) - Ambas condiciones\n   • O (OR) - Al menos una\n   • Combina múltiples condiciones"
+  },
+  "faq_q29": {
+    "message": "¿Cómo exporto reportes de envíos?"
+  },
+  "faq_a29": {
+    "message": "Reportes detallados de campañas:\n\n1. Ver reportes:\n   • Ve a \"Mensajería\"\n   • Click en \"Ver Reportes\"\n   • Lista de todos tus envíos\n\n2. Información incluida:\n   • Título del envío\n   • Fecha y hora\n   • Total de contactos\n   • Enviados exitosos\n   • Fallidos (con razón)\n   • Tiempo total\n\n3. Exportar a CSV:\n   • Click en \"Exportar\"\n   • Descarga archivo CSV\n   • Incluye:\n     - Nombre del contacto\n     - Teléfono\n     - Estado (enviado/fallido)\n     - Hora de envío\n     - Mensaje enviado\n\n4. Análisis:\n   • Tasa de éxito\n   • Contactos problemáticos\n   • Tiempos de envío\n   • Optimiza futuras campañas\n\n5. Función VIP:\n   • Reportes avanzados\n   • Estadísticas de lectura\n   • Respuestas recibidas\n   • Gráficos de rendimiento"
+  },
+  "faq_q30": {
+    "message": "¿Cómo uso Google Sheets con Wasubo?"
+  },
+  "faq_a30": {
+    "message": "Integración con Google Sheets (VIP):\n\n1. Autorizar acceso:\n   • En Flow, bloque \"Google Sheets\"\n   • Click \"Autorizar con Google\"\n   • Permite acceso a tus hojas\n\n2. Acciones disponibles:\n   • Agregar fila - Guardar datos\n   • Buscar - Consultar información\n   • Actualizar - Modificar datos\n   • Eliminar - Borrar registros\n\n3. Ejemplo: Guardar leads\n   • Captura: nombre, teléfono, email\n   • Agrega fila con esos datos\n   • Timestamp automático\n   • Organiza tus leads en Sheets\n\n4. Ejemplo: Consultar stock\n   • Usuario pregunta por producto\n   • Busca en Sheets por nombre\n   • Obtiene precio y disponibilidad\n   • Responde automáticamente\n\n5. Mapeo de columnas:\n   • Columna A = {{nombre}}\n   • Columna B = {{phone}}\n   • Columna C = {{email}}\n   • Columna D = {{fecha}}\n\nTodo en tiempo real, sin código"
+  },
+  "faq_q31": {
+    "message": "¿Qué hacer si los mensajes no se envían?"
+  },
+  "faq_a31": {
+    "message": "Solución de problemas de envío:\n\n1. Verificar WhatsApp Web:\n   • Debe estar abierto y conectado\n   • Teléfono con internet\n   • No en modo avión\n   • Sesión activa\n\n2. Verificar extensión:\n   • Extensión instalada y activa\n   • Permisos otorgados\n   • Actualizada a última versión\n   • Recarga la página si es necesario\n\n3. Verificar números:\n   • Formato correcto (+código país)\n   • Sin espacios ni guiones\n   • Números válidos de WhatsApp\n   • No bloqueados\n\n4. Verificar límites:\n   • Plan gratis: 200 mensajes\n   • Contador diario\n   • No baneado por WhatsApp\n\n5. Errores comunes:\n   • \"Rate limit\" - Pausas muy cortas\n   • \"Invalid number\" - Formato incorrecto\n   • \"Not a WhatsApp user\" - No tiene WhatsApp\n   • \"Blocked\" - Te bloqueó\n\nSi persiste: Contacta soporte con detalles del error"
+  },
+  "faq_q32": {
+    "message": "¿Cómo personalizo saludos según la hora?"
+  },
+  "faq_a32": {
+    "message": "Saludos dinámicos según hora del día:\n\n1. Variable {{greeting}}:\n   • Automática según hora\n   • 5am-12pm: \"Buenos días\"\n   • 12pm-7pm: \"Buenas tardes\"\n   • 7pm-5am: \"Buenas noches\"\n\n2. Uso básico:\n\"{{greeting}} {{nombre}}! 👋\n¿Cómo estás?\"\n\n3. Personalizado con rangos:\n{{greeting:Buen día|Buenas tardes|Buena noche}}\n\n4. Rangos personalizados:\n{{greeting:Mensaje mañana|Mensaje tarde|Mensaje noche##9:00-12:00:Mensaje específico||14:00-16:00:Otro mensaje}}\n\n5. Ejemplo completo:\n\"{{greeting}} {{nombre}}! 😊\n\n{{greeting:Espero que tengas un excelente día|Espero que tu tarde vaya genial|Que descanses bien}}\n\n¿En qué puedo ayudarte?\"\n\n6. Combina con:\n   • {{day}} - Día de semana\n   • {{date}} - Fecha actual\n   • {{time}} - Hora exacta\n\nMensajes más naturales y personalizados"
+  },
+  "faq_q33": {
+    "message": "¿Cómo uso contadores incrementales?"
+  },
+  "faq_a33": {
+    "message": "Contadores para numeración automática:\n\n1. Variable {{counter:N}}:\n   • N = número inicial\n   • Se incrementa automáticamente\n   • Útil para facturas, tickets, códigos\n\n2. Ejemplos:\n   • {{counter:1}} → 1, 2, 3, 4...\n   • {{counter:100}} → 100, 101, 102...\n   • {{counter:1000}} → 1000, 1001, 1002...\n\n3. Uso en mensajes:\n\"Hola {{nombre}}!\n\nTu número de orden es: #{{counter:1000}}\n\nGuárdalo para seguimiento.\"\n\n4. Múltiples contadores:\n\"Ticket: T-{{counter:1}}\nFactura: F-{{counter:100}}\nCódigo: {{counter:5000}}\"\n\n5. Casos de uso:\n   • Números de orden\n   • IDs de cliente\n   • Códigos de descuento únicos\n   • Tickets de soporte\n   • Facturas secuenciales\n\n6. Importante:\n   • Se reinicia al recargar página\n   • Usa con [[RAND]] para IDs únicos\n   • Combina con fecha: {{date}}-{{counter:1}}"
+  },
+  "faq_q34": {
+    "message": "¿Cómo funcionan los emojis aleatorios?"
+  },
+  "faq_a34": {
+    "message": "Emojis variables para naturalidad:\n\n1. Sintaxis:\n[[EMOJI:😊|🎉|❤️|👍|✨]]\n\n2. Uso en mensajes:\n\"Hola {{nombre}}! [[EMOJI:👋|🙋|👍]]\n\n¿Cómo estás? [[EMOJI:😊|😃|🙂]]\"\n\n3. Por categoría:\n   • Saludos: [[EMOJI:👋|🙋|👍|✌️]]\n   • Felicidad: [[EMOJI:😊|😃|🙂|😄|🥰]]\n   • Celebración: [[EMOJI:🎉|🎊|🥳|🎈]]\n   • Corazones: [[EMOJI:❤️|💙|💚|💛|🧡]]\n   • Estrellas: [[EMOJI:⭐|✨|🌟|💫]]\n\n4. Ejemplo completo:\n\"[[EMOJI:👋|🙋]] Hola {{nombre}}!\n\nTenemos ofertas increíbles [[EMOJI:🎉|🎊|🥳]]\n\n[[EMOJI:👉|➡️]] Ver catálogo\n[[EMOJI:💬|📱]] Preguntar dudas\n\nGracias [[EMOJI:❤️|💙|💚]]\"\n\n5. Beneficios:\n   • Mensajes menos repetitivos\n   • Más naturales y humanos\n   • Evita detección de spam\n   • Mejor engagement\n\n6. Combina con palabras aleatorias:\n\"[[Hola|Buenos días|Qué tal]] [[EMOJI:👋|🙋]]\""
+  },
+  "faq_q35": {
+    "message": "¿Cómo gestiono múltiples campañas simultáneas?"
+  },
+  "faq_a35": {
+    "message": "Organiza tus campañas eficientemente:\n\n1. Usa Listas separadas:\n   • \"Leads Enero\"\n   • \"Clientes VIP\"\n   • \"Seguimiento Semana 1\"\n   • \"Promoción Verano\"\n\n2. Nombra envíos descriptivamente:\n   • \"Promo Black Friday - Lista VIP\"\n   • \"Seguimiento Leads - Día 3\"\n   • \"Recordatorio Pago - Morosos\"\n\n3. Programa con Calendario:\n   • Visualiza todas las campañas\n   • Evita solapamientos\n   • Distribuye envíos en el tiempo\n   • No satures a tus contactos\n\n4. Usa Plantillas:\n   • Plantilla por tipo de campaña\n   • Reutiliza y personaliza\n   • Mantén consistencia\n\n5. Reportes por campaña:\n   • Analiza cada envío\n   • Compara resultados\n   • Optimiza futuras campañas\n   • Identifica mejores horarios\n\n6. Tips:\n   • No envíes más de 1 mensaje/día por contacto\n   • Espacía campañas 48-72h\n   • Segmenta audiencias\n   • Personaliza según lista"
+  },
+  "faq_q36": {
+    "message": "¿Cómo hago mi primer envío masivo?"
+  },
+  "faq_a36": {
+    "message": "Guía paso a paso para principiantes:\n\n1. Prepara tu lista:\n   • Ve a \"Listas\" → \"Nueva Lista\"\n   • Importa contactos desde WhatsApp o CSV\n   • Verifica que los números sean correctos\n\n2. Crea tu mensaje:\n   • Ve a \"Mensajería\"\n   • Escribe tu mensaje\n   • Usa variables: {{nombre}}, {{phone}}\n   • Agrega emojis y formato\n\n3. Selecciona destinatarios:\n   • Click en \"Seleccionar Lista\"\n   • Elige tu lista creada\n   • Revisa cantidad de contactos\n\n4. Configura envío:\n   • Ajusta pausas (6-12 segundos recomendado)\n   • Activa \"Simular escritura\"\n   • Revisa configuración anti-baneo\n\n5. Envía:\n   • Click en \"Enviar Mensajes\"\n   • Confirma el envío\n   • Espera a que termine\n   • Revisa reporte al finalizar\n\nTip: Empieza con grupos pequeños (10-20 contactos) para probar"
+  },
+  "faq_q37": {
+    "message": "¿Cuáles son las diferencias entre Free y VIP?"
+  },
+  "faq_a37": {
+    "message": "Comparación de planes:\n\nPlan FREE:\n• 200 mensajes/día (120 sin ads + 80 con ads)\n• Después: 20 mensajes cada 24h\n• Funciones básicas\n• Información en mensajes\n• 2 Flows máximo\n• Soporte estándar\n\nPlan VIP:\n• ✅ Mensajes ILIMITADOS\n• ✅ SIN información en mensajes\n• ✅ Flows ilimitados\n• ✅ Bloques avanzados (IA, Webhooks, Google Sheets)\n• ✅ Audios y videos\n• ✅ Backup/Restauración\n• ✅ Soporte prioritario 24/7\n• ✅ Estadísticas avanzadas\n• ✅ Variables personalizadas ilimitadas\n• ✅ Actualizaciones prioritarias\n\nPrecio VIP:\n• Desde $20/mes\n• Planes mensuales, trimestrales, anuales\n• Descuentos por pago anual"
+  },
+  "faq_q38": {
+    "message": "¿Cómo actualizo a VIP y métodos de pago?"
+  },
+  "faq_a38": {
+    "message": "Proceso de actualización:\n\n1. Acceder:\n   • Click en \"VIP\" en el menú\n   • O visita Wasubo/vip\n   • Inicia sesión con tu cuenta\n\n2. Seleccionar plan:\n   • Mensual: $20/mes\n   • Trimestral: $54 (10% descuento)\n   • Anual: $192 (20% descuento)\n\n3. Métodos de pago:\n   • 💳 Tarjeta de crédito/débito\n   • 🏦 Transferencia bancaria\n   • 💰 PayPal\n   • 🌎 Pagos internacionales\n   • 📱 Pago móvil (según país)\n\n4. Activación:\n   • Pago procesado en minutos\n   • Recibe confirmación por email\n   • Recarga la extensión\n   • VIP activo inmediatamente\n\n5. Facturación:\n   • Facturas automáticas por email\n   • Renovación automática\n   • Cancela cuando quieras\n   • Sin compromisos\n\n¿Dudas? Contacta soporte antes de pagar"
+  },
+  "faq_q39": {
+    "message": "¿Qué bloques están disponibles en Flows?"
+  },
+  "faq_a39": {
+    "message": "Bloques disponibles:\n\nBLOQUES BÁSICOS (Free):\n• 📝 Mensaje - Enviar texto\n• ❓ Pregunta - Capturar respuesta\n• 📋 Menú - Opciones múltiples\n• ⏱️ Delay - Pausar conversación\n• 🔀 Condición - Bifurcar según respuesta\n\nBLOQUES MULTIMEDIA (Free):\n• 📷 Imagen - Enviar foto\n• 🎤 Audio - Enviar audio\n• 🎥 Video - Enviar video\n\nBLOQUES AVANZADOS (VIP):\n• 🤖 IA - ChatGPT, Claude, Gemini\n• 🔗 Webhook - Llamar APIs externas\n• 📊 Google Sheets - Leer/escribir datos\n• 📅 Google Calendar - Crear eventos\n• 🔄 Variable - Guardar/modificar datos\n• 🎲 Aleatorio - Rutas aleatorias\n\nCada bloque se conecta arrastrando desde los puntos de conexión.\n\nTip: Combina bloques para crear flujos complejos"
+  },
+  "faq_q40": {
+    "message": "¿Cómo funcionan los triggers en Flows?"
+  },
+  "faq_a40": {
+    "message": "Triggers activan tus flows:\n\n1. TRIGGER POR PALABRAS CLAVE:\n   • Usuario escribe palabra específica\n   • Ejemplo: \"precio\", \"info\", \"comprar\"\n   • Puedes agregar múltiples palabras\n   • No distingue mayúsculas/minúsculas\n\n2. TRIGGER POR DEFECTO:\n   • Se activa con CUALQUIER mensaje\n   • Solo puede haber 1 flow por defecto\n   • Útil para bienvenida automática\n   • Responde a todo lo que no coincida\n\n3. CONFIGURAR TRIGGER:\n   • Abre tu flow\n   • Click en \"Configuración\"\n   • Sección \"Trigger\"\n   • Agrega palabras o marca \"Por defecto\"\n\n4. APLICAR A:\n   • Todos los chats\n   • Solo chats personales\n   • Solo grupos\n\n5. COOLDOWN:\n   • Tiempo mínimo entre activaciones\n   • Evita spam del mismo flow\n   • Configurable por flow\n\nTip: Usa palabras clave específicas para evitar activaciones accidentales"
+  },
+  "faq_q41": {
+    "message": "¿Cuál es la diferencia entre Chatbot y Flow?"
+  },
+  "faq_a41": {
+    "message": "Diferencias clave:\n\nCHATBOT (Respuesta Única):\n• ✅ Responde con 1 mensaje\n• ✅ Configuración rápida (2 minutos)\n• ✅ Ideal para FAQs simples\n• ✅ Palabras clave + respuesta\n• ✅ Sin bloques ni conexiones\n• ✅ Perfecto para principiantes\n\nEjemplo: Usuario escribe \"horario\" → Bot responde \"Atendemos Lun-Vie 9am-6pm\"\n\nFLOW (Conversación Completa):\n• ✅ Conversación de múltiples pasos\n• ✅ Captura respuestas del usuario\n• ✅ Bifurcaciones y condiciones\n• ✅ Integración con IA, APIs, Sheets\n• ✅ Variables y lógica compleja\n• ✅ Para procesos avanzados\n\nEjemplo: Proceso de venta completo con preguntas, validaciones, y guardado en base de datos\n\n¿CUÁNDO USAR CADA UNO?\n• Chatbot: Respuestas rápidas, horarios, precios fijos\n• Flow: Ventas, formularios, soporte complejo, automatización\n\nPuedes tener ambos activos simultáneamente"
+  },
+  "faq_q42": {
+    "message": "¿Cómo configuro horarios para respuestas automáticas?"
+  },
+  "faq_a42": {
+    "message": "Respuestas según horario:\n\n1. HORARIO DE ATENCIÓN:\n   • Crea chatbot \"Fuera de horario\"\n   • Palabras clave: cualquiera\n   • Activa \"Solo fuera de horario\"\n   • Configura tu horario de atención\n\n2. CONFIGURAR HORARIO:\n   • Lunes a Viernes: 9:00 - 18:00\n   • Sábados: 9:00 - 13:00\n   • Domingos: Cerrado\n   • Personaliza según tu negocio\n\n3. MENSAJE FUERA DE HORARIO:\n\"Hola {{nombre}}! 👋\n\nGracias por contactarnos.\n\nNuestro horario de atención es:\n🕐 Lun-Vie: 9am - 6pm\n🕐 Sábados: 9am - 1pm\n❌ Domingos: Cerrado\n\nTe responderemos en cuanto abramos.\n\n¿Es urgente? Llama al: +57 300 123 4567\"\n\n4. MENSAJE EN HORARIO:\n   • Crea otro chatbot\n   • Activa \"Solo en horario\"\n   • Respuesta de bienvenida\n\n5. COMBINAR CON FLOWS:\n   • Flow activo en horario\n   • Chatbot activo fuera de horario\n   • Mejor experiencia de usuario"
+  },
+  "faq_q43": {
+    "message": "¿Cómo uso recordatorios y tareas en el Calendario?"
+  },
+  "faq_a43": {
+    "message": "Gestiona tu tiempo:\n\nRECORDATORIOS:\n1. Crear:\n   • Click en fecha/hora\n   • Selecciona \"Recordatorio\"\n   • Escribe qué recordar\n   • Guarda\n\n2. Notificación:\n   • Te notifica a la hora exacta\n   • Aparece popup en pantalla\n   • Sonido de alerta\n   • No envía mensajes\n\n3. Usos:\n   • Llamar a cliente\n   • Seguimiento de lead\n   • Revisar respuestas\n   • Tareas personales\n\nTAREAS:\n1. Crear:\n   • Click en fecha\n   • Selecciona \"Tarea\"\n   • Describe la tarea\n   • Asigna prioridad\n\n2. Gestión:\n   • Marca como completada\n   • Reprograma si es necesario\n   • Agrega notas\n   • Organiza por prioridad\n\n3. Usos:\n   • Lista de pendientes\n   • Seguimiento de proyectos\n   • Gestión de ventas\n   • Organización personal\n\nTip: Combina recordatorios + envíos programados para workflows completos"
+  },
+  "faq_q44": {
+    "message": "¿Cómo edito o cancelo eventos programados?"
+  },
+  "faq_a44": {
+    "message": "Gestión de eventos:\n\nEDITAR EVENTO:\n1. Abre Calendario\n2. Click en el evento\n3. Aparece modal con detalles\n4. Click en \"Editar\"\n5. Modifica:\n   • Fecha/hora\n   • Mensaje\n   • Destinatarios\n   • Configuración\n6. Guarda cambios\n\nCANCELAR EVENTO:\n1. Click en el evento\n2. Click en \"Eliminar\"\n3. Confirma cancelación\n4. El evento se borra\n5. NO se enviará\n\nIMPORTANTE:\n• Solo puedes editar eventos FUTUROS\n• Eventos pasados no se pueden modificar\n• Eventos en proceso no se pueden cancelar\n• Los cambios son inmediatos\n\nVER EVENTOS:\n• Vista Mes: Todos los eventos\n• Vista Semana: Detalle semanal\n• Vista Día: Hora por hora\n• Vista Lista: Todos en lista\n\nCOLORES:\n• 🟢 Verde: Envío programado\n• 🔵 Azul: Recordatorio\n• 🟡 Amarillo: Tarea\n• ⚪ Gris: Evento pasado"
+  },
+  "faq_q45": {
+    "message": "¿Cómo configuro la extensión por primera vez?"
+  },
+  "faq_a45": {
+    "message": "Configuración inicial:\n\n1. INSTALACIÓN:\n   • Instala desde Chrome Web Store\n   • Acepta permisos\n   • Abre WhatsApp Web\n   • Recarga la página\n\n2. PRIMER USO:\n   • Aparece icono de Wasubo\n   • Click para abrir panel\n   • Completa tutorial rápido\n   • Explora las secciones\n\n3. CONFIGURACIÓN BÁSICA:\n   • Ve a \"Configuración\"\n   • Selecciona \"Cuenta Nueva\" si es nueva\n   • O \"Cuenta Establecida\" si tiene +3 meses\n   • Ajusta pausas según recomendaciones\n\n4. CREAR PRIMERA LISTA:\n   • Ve a \"Listas\"\n   • Click \"Nueva Lista\"\n   • Importa contactos\n   • Verifica números\n\n5. PRIMER ENVÍO:\n   • Ve a \"Mensajería\"\n   • Escribe mensaje simple\n   • Selecciona 5-10 contactos\n   • Envía para probar\n\n6. EXPLORAR:\n   • Revisa \"Plantillas\"\n   • Explora \"Flows\"\n   • Configura \"Chatbot\"\n   • Programa en \"Calendario\"\n\nTip: Empieza con envíos pequeños y aumenta gradualmente"
+  },
+  "faq_q46": {
+    "message": "¿Qué permisos necesita la extensión y por qué?"
+  },
+  "faq_a46": {
+    "message": "Permisos explicados:\n\nPERMISOS REQUERIDOS:\n\n1. 📱 Acceso a WhatsApp Web:\n   • Para leer y enviar mensajes\n   • Interactuar con la interfaz\n   • Detectar contactos y grupos\n   • NECESARIO para funcionar\n\n2. 💾 Almacenamiento local:\n   • Guardar tus listas\n   • Guardar plantillas\n   • Guardar configuración\n   • Todo en TU dispositivo\n\n3. 🌐 Conexión a internet:\n   • Verificar licencia VIP\n   • Actualizar extensión\n   • Conectar con APIs (IA, Webhooks)\n   • Solo cuando lo uses\n\n4. 📋 Portapapeles:\n   • Copiar/pegar mensajes\n   • Importar datos\n   • Exportar reportes\n   • Solo cuando lo solicites\n\nSEGURIDAD:\n• ✅ NO leemos tus mensajes privados\n• ✅ NO compartimos tus contactos\n• ✅ Datos encriptados localmente\n• ✅ Sin acceso a tu cuenta de WhatsApp\n• ✅ Código verificado por Google\n\nPRIVACIDAD:\n• Tus datos NUNCA salen de tu dispositivo\n• Excepto: Backup manual que TÚ descargas\n• No vendemos ni compartimos información\n• Cumplimos GDPR y regulaciones\n\nRevoca permisos en: chrome://extensions"
+  },
+  "faq_q47": {
+    "message": "¿Dónde encuentro tutoriales y recursos de ayuda?"
+  },
+  "faq_a47": {
+    "message": "Recursos disponibles:\n\n1. CENTRO DE AYUDA:\n   • Esta sección de FAQs\n   • 50+ preguntas respondidas\n   • Búsqueda por categoría\n   • Actualizado constantemente\n\n2. VIDEO TUTORIALES:\n   • YouTube: youtube.com/@Wasubo\n   • Tutoriales paso a paso\n   • Casos de uso reales\n   • Tips y trucos\n   • Actualizaciones semanales\n\n3. DOCUMENTACIÓN:\n   • Wasubo/docs\n   • Guías completas\n   • Ejemplos de código\n   • APIs y webhooks\n   • Integraciones\n\n4. BLOG:\n   • Wasubo/blog\n   • Casos de éxito\n   • Mejores prácticas\n   • Estrategias de marketing\n   • Novedades y actualizaciones\n\n5. COMUNIDAD:\n   • Grupo de WhatsApp (próximamente)\n   • Foro de usuarios\n   • Comparte experiencias\n   • Aprende de otros\n\n6. SOPORTE DIRECTO:\n   • Chat en vivo (VIP)\n   • Email: soporte@Wasubo\n   • WhatsApp: Desde esta sección\n   • Horario: Lun-Vie 9am-6pm GMT-5\n\nTip: Suscríbete al canal de YouTube para no perderte tutoriales"
+  },
+  "faq_q48": {
+    "message": "¿Cómo me entero de nuevas funciones y actualizaciones?"
+  },
+  "faq_a48": {
+    "message": "Mantente actualizado:\n\n1. NOTIFICACIONES EN LA EXTENSIÓN:\n   • Badge con número de novedades\n   • Popup con changelog\n   • Aparece al actualizar\n   • Revisa en \"Configuración\" → \"Novedades\"\n\n2. EMAIL:\n   • Newsletter mensual\n   • Anuncios importantes\n   • Nuevas funciones\n   • Suscríbete en Wasubo\n\n3. REDES SOCIALES:\n   • Twitter/X: @Wasubo\n   • Instagram: @Wasubo.oficial\n   • Facebook: /Wasubomarketing\n   • LinkedIn: /company/Wasubo\n\n4. BLOG:\n   • Wasubo/blog\n   • Artículos detallados\n   • Guías de nuevas funciones\n   • Casos de uso\n\n5. CHANGELOG:\n   • Wasubo/changelog\n   • Historial completo\n   • Todas las versiones\n   • Detalles técnicos\n\n6. DENTRO DE LA EXTENSIÓN:\n   • Icono \"🆕\" en nuevas funciones\n   • Tooltips explicativos\n   • Tour guiado opcional\n\nPRÓXIMAS FUNCIONES:\n• Integración con CRMs\n• Más proveedores de IA\n• Análisis avanzados\n• App móvil\n• Y mucho más...\n\nUsuarios VIP reciben acceso anticipado a betas"
+  },
+  "faq_q49": {
+    "message": "¿Cuál es la velocidad óptima de envío?"
+  },
+  "faq_a49": {
+    "message": "Velocidad recomendada según tipo de cuenta:\n\nCUENTA NUEVA (< 3 meses):\n• Pausa entre contactos: 10-15 segundos\n• Contactos por lote: 10\n• Pausa entre lotes: 120 segundos\n• Máximo diario: 50-100 mensajes\n• Velocidad: ~200 mensajes/hora\n\nCUENTA ESTABLECIDA (3-12 meses):\n• Pausa entre contactos: 6-10 segundos\n• Contactos por lote: 15\n• Pausa entre lotes: 90 segundos\n• Máximo diario: 150-300 mensajes\n• Velocidad: ~350 mensajes/hora\n\nCUENTA ANTIGUA (> 12 meses):\n• Pausa entre contactos: 4-8 segundos\n• Contactos por lote: 20\n• Pausa entre lotes: 60 segundos\n• Máximo diario: 300-500 mensajes\n• Velocidad: ~500 mensajes/hora\n\nFACTORES QUE AFECTAN:\n• Edad de la cuenta\n• Historial de baneos\n• Tipo de mensajes\n• Hora del día\n• Respuestas recibidas\n\nSEÑALES DE ALERTA:\n• Mensajes no se envían\n• \"Rate limit exceeded\"\n• Cuenta temporalmente bloqueada\n• Contactos no reciben mensajes\n\nSi ves alertas: REDUCE velocidad inmediatamente"
+  },
+  "faq_q50": {
+    "message": "¿Cómo veo estadísticas en tiempo real durante el envío?"
+  },
+  "faq_a50": {
+    "message": "Monitoreo en tiempo real:\n\nDURANTE EL ENVÍO:\n1. Barra de progreso:\n   • Porcentaje completado\n   • Contactos enviados/total\n   • Tiempo estimado restante\n   • Velocidad actual\n\n2. Estadísticas en vivo:\n   • ✅ Enviados exitosos\n   • ❌ Fallidos\n   • ⏳ Pendientes\n   • ⏸️ Pausados\n\n3. Logs en tiempo real:\n   • Cada mensaje enviado\n   • Errores específicos\n   • Pausas entre lotes\n   • Estado de conexión\n\n4. Controles:\n   • ⏸️ Pausar envío\n   • ▶️ Reanudar\n   • ⏹️ Detener completamente\n   • 📊 Ver detalles\n\nDESPUÉS DEL ENVÍO:\n1. Reporte completo:\n   • Total enviados\n   • Tasa de éxito\n   • Tiempo total\n   • Errores detallados\n\n2. Exportar datos:\n   • CSV con todos los contactos\n   • Estado de cada envío\n   • Hora exacta\n   • Razón de fallo\n\n3. Análisis:\n   • Mejor hora de envío\n   • Contactos problemáticos\n   • Optimizaciones sugeridas\n\nTip: No cierres WhatsApp Web durante el envío"
+  }
+}
